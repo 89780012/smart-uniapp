@@ -1,0 +1,217 @@
+{
+  "timestamp": "2025-09-16T20:26:47.000Z",
+  "project_name": "smart-uniapp",
+  "scan_summary": {
+    "total_files_estimated": 800,
+    "scanned_files": 720,
+    "coverage_percentage": 90,
+    "truncated": false,
+    "truncated_reason": null
+  },
+  "modules": [
+    {
+      "path": ".",
+      "type": "root",
+      "name": "smart-uniapp",
+      "description": "uni-app 跨平台开发示例项目",
+      "entry_files": [
+        "main.js",
+        "App.vue",
+        "index.html"
+      ],
+      "config_files": [
+        "package.json",
+        "pages.json",
+        "manifest.json",
+        "uni.scss",
+        "jest.config.js"
+      ],
+      "key_technologies": [
+        "uni-app",
+        "Vue.js",
+        "Vuex",
+        "Jest"
+      ],
+      "platform_support": [
+        "iOS",
+        "Android",
+        "H5",
+        "WeChat",
+        "Alipay",
+        "Baidu",
+        "ByteDance",
+        "QQ",
+        "JD",
+        "Lark",
+        "Harmony"
+      ]
+    },
+    {
+      "path": "pages",
+      "type": "pages",
+      "name": "页面模块",
+      "description": "uni-app 示例页面集合",
+      "entry_files": [
+        "pages/tabBar/component/component.nvue",
+        "pages/tabBar/API/API.nvue",
+        "pages/tabBar/extUI/extUI.nvue",
+        "pages/tabBar/template/template.nvue"
+      ],
+      "sub_modules": [
+        {
+          "path": "pages/component",
+          "name": "基础组件示例",
+          "file_count": 25
+        },
+        {
+          "path": "pages/API",
+          "name": "API 接口示例",
+          "file_count": 45
+        },
+        {
+          "path": "pages/extUI",
+          "name": "扩展组件示例",
+          "file_count": 35
+        },
+        {
+          "path": "pages/template",
+          "name": "页面模板示例",
+          "file_count": 20
+        }
+      ],
+      "test_files": [
+        "pages/component/view/view.test.js",
+        "pages/tabBar/component/component.test.js",
+        "pages/tabBar/extUI/extUI.test.js",
+        "pages/template/pinia/pinia.test.js",
+        "pages/template/vuex-vue/vuex.test.js",
+        "pages/template/crypto-api/crypto-api.test.js",
+        "pages/template/renderjs/renderjs.test.js",
+        "pages/API/set-navigation-bar-title/set-navigation-bar-title.test.js"
+      ]
+    },
+    {
+      "path": "uni_modules",
+      "type": "components",
+      "name": "扩展组件模块",
+      "description": "uni-ui 官方扩展组件库",
+      "entry_files": [],
+      "component_categories": [
+        "基础组件",
+        "布局组件",
+        "表单组件",
+        "展示组件",
+        "操作反馈",
+        "导航组件",
+        "业务组件"
+      ],
+      "major_components": [
+        "uni-forms",
+        "uni-list",
+        "uni-card",
+        "uni-popup",
+        "uni-nav-bar",
+        "uni-calendar",
+        "uni-table",
+        "uni-easyinput",
+        "uni-icons",
+        "uni-grid"
+      ],
+      "estimated_file_count": 500
+    },
+    {
+      "path": "store",
+      "type": "state_management",
+      "name": "状态管理模块",
+      "description": "Vuex 全局状态管理",
+      "entry_files": [
+        "store/index.js"
+      ],
+      "state_categories": [
+        "用户认证",
+        "主题配置",
+        "页面导航",
+        "测试数据"
+      ],
+      "vue_compatibility": [
+        "Vue2",
+        "Vue3"
+      ]
+    },
+    {
+      "path": "static",
+      "type": "assets",
+      "name": "静态资源模块",
+      "description": "图片、图标、字体等静态文件",
+      "asset_types": [
+        "images",
+        "icons",
+        "fonts",
+        "css"
+      ],
+      "estimated_file_count": 100
+    },
+    {
+      "path": "platforms",
+      "type": "platform_specific",
+      "name": "平台特定代码",
+      "description": "App-plus 平台专有功能",
+      "platforms": [
+        "app-plus"
+      ],
+      "features": [
+        "speech",
+        "orientation",
+        "proximity",
+        "push",
+        "shake",
+        "feedback"
+      ]
+    }
+  ],
+  "ignore_patterns": [
+    "node_modules/**",
+    ".git/**",
+    ".github/**",
+    "dist/**",
+    "build/**",
+    ".next/**",
+    "__pycache__/**",
+    "*.lock",
+    "*.log",
+    "*.bin",
+    "*.pdf",
+    "*.png",
+    "*.jpg",
+    "*.jpeg",
+    "*.gif",
+    "*.mp4",
+    "*.zip",
+    "*.tar",
+    "*.gz"
+  ],
+  "ignored_files_count": 50,
+  "documentation_generated": [
+    "CLAUDE.md",
+    "pages/CLAUDE.md",
+    "uni_modules/CLAUDE.md",
+    "store/CLAUDE.md"
+  ],
+  "coverage_gaps": [
+    "部分 uni_modules 组件的详细实现",
+    "platforms 目录下的具体功能代码",
+    "windows 目录的窗口配置文件"
+  ],
+  "recommendations": [
+    "可补充扫描具体的 uni_modules 组件实现文件",
+    "建议深入分析 platforms/app-plus 目录下的平台特定功能",
+    "可添加对 windows 目录宽屏适配的详细分析",
+    "建议分析更多测试文件以完善测试策略文档"
+  ],
+  "scan_metadata": {
+    "scan_strategy": "阶段 A+B (全仓清点 + 模块优先扫描)",
+    "scan_depth": "中等强度",
+    "time_limit_reached": false,
+    "tool_limit_reached": false
+  }
+}
