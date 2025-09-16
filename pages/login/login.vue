@@ -58,10 +58,44 @@
 		},
 		methods: {
 			login() {
+				// 基本验证
+				if (!this.account) {
+					uni.showToast({
+						title: "请输入手机号",
+						icon: 'none'
+					})
+					return
+				}
+
+				if (!this.vcode) {
+					uni.showToast({
+						title: "请输入验证码",
+						icon: 'none'
+					})
+					return
+				}
+
+				if (!this.pactChecked) {
+					uni.showToast({
+						title: "请同意用户协议",
+						icon: 'none'
+					})
+					return
+				}
+
+				// 模拟登录成功
 				uni.showToast({
-					title: "登录",
-					icon: 'none'
+					title: "登录成功",
+					icon: 'success',
+					duration: 1500
 				})
+
+				// 延迟跳转，让用户看到成功提示
+				setTimeout(() => {
+					uni.switchTab({
+						url: '/pages/tabBar/component/component'
+					})
+				}, 1500)
 			},
 			getVcode() {
 				this.vcodeTime = 60
