@@ -93,7 +93,7 @@
 				// 延迟跳转，让用户看到成功提示
 				setTimeout(() => {
 					uni.switchTab({
-						url: '/pages/tabBar/component/component'
+						url: '/pages/tabBar/home/home'
 					})
 				}, 1500)
 			},

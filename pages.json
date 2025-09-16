@@ -12,11 +12,38 @@
 		}
 	},
 	"pages": [
-		// pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
 		{
 			"path": "pages/login/login",
 			"style": {
 				"navigationBarTitleText": "登录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/tabBar/mycenter/index",
+			"style": {
+			"navigationBarTitleText": "个人中心",
+			"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/tabBar/mycenter/index2",
+			"style": {
+			"navigationBarTitleText": "个人中心",
+			"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/tabBar/mycenter/index3",
+			"style": {
+			"navigationBarTitleText": "个人中心",
+			"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/tabBar/home/home",
+			"style": {
+				"navigationBarTitleText": "首页",
 				"navigationStyle": "custom"
 			}
 		},
@@ -1407,27 +1434,42 @@
 		"borderStyle": "black",
 		"backgroundColor": "#F8F8F8",
 		"list": [{
-				"pagePath": "pages/tabBar/component/component",
-				"iconPath": "static/component.png",
-				"selectedIconPath": "static/componentHL.png",
-				"text": "内置组件"
+				"pagePath": "pages/tabBar/home/home",
+				"iconPath": "static/home.png",
+				"selectedIconPath": "static/home-active.png",
+				"text": "首页"
 			},
 			{
-				"pagePath": "pages/tabBar/API/API",
-				"iconPath": "static/api.png",
-				"selectedIconPath": "static/apiHL.png",
-				"text": "接口"
-			}, {
-				"pagePath": "pages/tabBar/extUI/extUI",
-				"iconPath": "static/extui.png",
-				"selectedIconPath": "static/extuiHL.png",
-				"text": "扩展组件"
-			}, {
-				"pagePath": "pages/tabBar/template/template",
-				"iconPath": "static/template.png",
-				"selectedIconPath": "static/templateHL.png",
-				"text": "模板"
+				"pagePath": "pages/tabBar/mycenter/index2",
+				"iconPath": "static/component.png",
+				"selectedIconPath": "static/componentHL.png",
+				"text": "个人",
+				"style": {
+					"navigationBarTitleText": "个人中心1"
+				}
 			}
+			// {
+			// 	"pagePath": "pages/tabBar/component/component",
+			// 	"iconPath": "static/component.png",
+			// 	"selectedIconPath": "static/componentHL.png",
+			// 	"text": "内置组件"
+			// },
+			// {
+			// 	"pagePath": "pages/tabBar/API/API",
+			// 	"iconPath": "static/api.png",
+			// 	"selectedIconPath": "static/apiHL.png",
+			// 	"text": "接口"
+			// }, {
+			// 	"pagePath": "pages/tabBar/extUI/extUI",
+			// 	"iconPath": "static/extui.png",
+			// 	"selectedIconPath": "static/extuiHL.png",
+			// 	"text": "扩展组件"
+			// }, {
+			// 	"pagePath": "pages/tabBar/template/template",
+			// 	"iconPath": "static/template.png",
+			// 	"selectedIconPath": "static/templateHL.png",
+			// 	"text": "模板"
+			// }
 		]
 	}
 }
